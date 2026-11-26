@@ -469,6 +469,84 @@ h1, h2, h3 {
   font-size: .8125rem;
 }
 
+.sterne-section {
+  border-top: 1px solid var(--border);
+}
+
+.sterne-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: center;
+  gap: 60px;
+  margin-bottom: 36px;
+}
+
+.sterne-heading p, .sterne-brands p {
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.sterne-source {
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.sterne-group-logo {
+  display: grid;
+  min-height: 160px;
+  padding: 24px;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.sterne-group-logo img {
+  display: block;
+  width: min(100%, 310px);
+  height: auto;
+}
+
+.sterne-brands {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sterne-brands li {
+  display: grid;
+  grid-template-rows: 84px auto 1fr;
+  justify-items: center;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+.sterne-brands img {
+  display: block;
+  width: 100%;
+  max-width: 104px;
+  height: 76px;
+  object-fit: contain;
+}
+
+.sterne-brands h3 {
+  font-size: 1rem;
+}
+
+.sterne-brands p {
+  align-self: start;
+  margin: 0;
+  font-size: .875rem;
+}
+
 .zone-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
@@ -715,7 +793,7 @@ h1, h2, h3 {
   font-size: .75rem;
 }
 
-@media (max-width: 1000px) {
+@media (max-width: 1100px) {
   .nav-links {
     gap: 8px 17px;
   }
@@ -726,11 +804,7 @@ h1, h2, h3 {
   }
 }
 
-@media (max-width: 900px) {
-  :root {
-    --section-space: 72px;
-  }
-
+@media (max-width: 1020px) {
   .navigation:not(.menu-ready) {
     flex-wrap: wrap;
     justify-content: center;
@@ -765,6 +839,12 @@ h1, h2, h3 {
   .nav-quote {
     display: none;
   }
+}
+
+@media (max-width: 900px) {
+  :root {
+    --section-space: 72px;
+  }
 
   .fact-grid, .company-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -793,6 +873,10 @@ h1, h2, h3 {
 
   .experience-grid, .partner {
     gap: 30px;
+  }
+
+  .sterne-heading {
+    gap: 28px;
   }
 
   .photo-note {
@@ -841,6 +925,24 @@ h1, h2, h3 {
 
   .service-grid, .company-grid, .footer-grid, .form-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sterne-heading {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sterne-group-logo {
+    min-height: 120px;
+  }
+
+  .sterne-brands {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .sterne-brands li {
+    padding-inline: 10px;
+    overflow-wrap: anywhere;
   }
 
   .experience-photo img {

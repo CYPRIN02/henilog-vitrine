@@ -10,10 +10,24 @@ def test_home_and_health():
     assert response.status_code == 200
     page = response.get_data(as_text=True)
     assert all(f'id="{section}"' in page for section in (
-        "accueil", "services", "experience", "zones", "entreprise", "contact"
+        "accueil", "services", "experience", "groupe-sterne", "zones", "entreprise", "contact"
     ))
     assert client.get("/static/images/entrepot.jpg").status_code == 200
     assert client.get("/health").get_json()["status"] == "ok"
+
+
+def test_sterne_logos_are_embedded_and_served():
+    client = create_app("testing").test_client()
+    page = client.get("/").get_data(as_text=True)
+    for file in (
+        "groupe-sterne.png", "sterne-regular.png", "sterne-express.png",
+        "sterne-time-critical.png", "sterne-care.png", "sterne-city.png", "nox.png",
+    ):
+        path = f"/static/images/sterne/{file}"
+        assert f'src="{path}"' in page
+        logo = client.get(path)
+        assert logo.status_code == 200
+        assert logo.mimetype == "image/png"
 
 
 def test_contact_request_is_saved():

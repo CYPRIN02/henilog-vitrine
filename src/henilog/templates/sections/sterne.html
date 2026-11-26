@@ -1,0 +1,41 @@
+{% set sterne = site.sterne %}
+{% set image_dir = 'images/sterne/' %}
+<section class="section sterne-section" id="groupe-sterne" aria-labelledby="sterne-title">
+  <div class="wrap">
+    <div class="sterne-heading">
+      <div>
+        <span class="eyebrow">{{ sterne.eyebrow }}</span>
+        <h2 class="section-title" id="sterne-title">{{ sterne.title }}</h2>
+        <p>{{ sterne.intro }}</p>
+        <a class="sterne-source" href="{{ sterne.source.url }}">{{ sterne.source.label }}</a>
+      </div>
+      <div class="sterne-group-logo">
+        <img
+          src="{{ asset_url(image_dir ~ sterne.logo.file) }}"
+          alt="{{ sterne.logo.alt }}"
+          width="{{ sterne.logo.width }}"
+          height="{{ sterne.logo.height }}"
+          loading="lazy"
+          decoding="async"
+        >
+      </div>
+    </div>
+
+    <ul class="sterne-brands">
+      {% for brand in sterne.brands %}
+        <li>
+          <img
+            src="{{ asset_url(image_dir ~ brand.file) }}"
+            alt=""
+            width="{{ brand.width }}"
+            height="{{ brand.height }}"
+            loading="lazy"
+            decoding="async"
+          >
+          <h3>{{ brand.name }}</h3>
+          <p>{{ brand.description }}</p>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

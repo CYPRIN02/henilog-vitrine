@@ -22,6 +22,7 @@ henilog = [
     "static/css/*.css",
     "static/js/*.js",
     "static/images/*.jpg",
+    "static/images/sterne/*.png",
     "static/fonts/*",
 ]
 

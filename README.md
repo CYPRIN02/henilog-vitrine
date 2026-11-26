@@ -1,6 +1,6 @@
 # HENILOG — Site vitrine
 
-Sources livrées par **AMADAGO IT** pour **HENILOG**. La version de travail présente les services, l’expérience avec NOVEA, les zones desservies et les informations de l’entreprise. Le dépôt contient une application Flask et permet de générer un aperçu HTML autonome à partir des mêmes modèles.
+Sources livrées par **AMADAGO IT** pour **HENILOG**. La version de travail présente les services, l’expérience avec NOVEA, les marques du Groupe STERNE, les zones desservies et les informations de l’entreprise. Le dépôt contient une application Flask et permet de générer un aperçu HTML autonome à partir des mêmes modèles.
 
 ## Démarrer sous Windows
 
@@ -17,6 +17,8 @@ Ouvrir [le site local](http://127.0.0.1:5000). Les demandes envoyées depuis Fla
 
 Sous Linux ou macOS, utiliser `python3 -m venv .venv`, copier le fichier avec `cp .env.example .env` et remplacer `.\.venv\Scripts\python.exe` par `.venv/bin/python`.
 
+Le dossier `.venv` est recréé sur la machine qui exécute le projet à partir de `requirements.txt`. Il est exclu du dépôt et de l’archive client.
+
 ## Modifier le site
 
 | Élément | Fichier ou dossier |
@@ -26,6 +28,7 @@ Sous Linux ou macOS, utiliser `python3 -m venv .venv`, copier le fichier avec `c
 | Structure des sections | `src/henilog/templates/sections/` |
 | Palette, typographie, mises en page et dimensions | `src/henilog/static/css/site.css` |
 | Photos et polices embarquées | `src/henilog/static/images/` et `src/henilog/static/fonts/` |
+| Logos du Groupe STERNE | `src/henilog/static/images/sterne/` |
 | Libellés, choix et validation côté serveur du formulaire | `src/henilog/forms.py` |
 
 Les textes JSON sont relus à chaque chargement Flask. Le fichier CSS commence par les variables de couleurs, typographie et espacements. Pour remplacer l’entrepôt et la carte, conserver les noms des photos ou modifier les deux chemins CSS. Le nom de la photo du camion est modifiable dans le JSON.
@@ -57,3 +60,4 @@ La livraison affiche le bandeau de travail et demande aux moteurs de recherche d
 
 - [Entrepôt](https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d), [camion](https://images.unsplash.com/photo-1616432043562-3671ea2e5242) et [carte](https://images.unsplash.com/photo-1524661135-423995f22d0b) utilisés dans la maquette.
 - Polices [Manrope](https://fonts.google.com/specimen/Manrope) et [Oswald](https://fonts.google.com/specimen/Oswald) sous SIL Open Font License. Les licences sont incluses dans `src/henilog/static/fonts/`.
+- Les logos du Groupe STERNE et de ses six marques illustrent le contexte de la collaboration avec NOVEA dans la maquette. Pour la mise en ligne officielle, valider leur utilisation avec leurs titulaires. [Présentation des marques du Groupe STERNE](https://www.groupe-sterne.com/fr/groupe-sterne-presentation/).

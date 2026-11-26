@@ -7,6 +7,7 @@
     {"id": "accueil", "label": "Accueil"},
     {"id": "services", "label": "Services"},
     {"id": "experience", "label": "Expérience"},
+    {"id": "groupe-sterne", "label": "Groupe STERNE"},
     {"id": "zones", "label": "Zones desservies"},
     {"id": "entreprise", "label": "L’entreprise"},
     {"id": "contact", "label": "Contact"}
@@ -73,6 +74,65 @@
       "tags": ["Sous-traitance", "Tournées régulières", "Gestion des chauffeurs", "Suivi opérationnel"]
     }
   },
+  "sterne": {
+    "eyebrow": "L’écosystème de Novéa",
+    "title": "Les marques du Groupe STERNE",
+    "intro": "L’expérience de HENILOG auprès de NOVEA s’inscrit dans l’histoire du Groupe STERNE. Le groupe présente Novéa IDF sous la marque STERNE City et cite également Novéa parmi les marques réunies sous STERNE Express.",
+    "logo": {
+      "file": "groupe-sterne.png",
+      "alt": "Groupe STERNE",
+      "width": 452,
+      "height": 120
+    },
+    "source": {
+      "label": "Présentation officielle du Groupe STERNE",
+      "url": "https://www.groupe-sterne.com/fr/groupe-sterne-presentation/"
+    },
+    "brands": [
+      {
+        "name": "STERNE Regular",
+        "description": "Transport régulier de jour et de nuit",
+        "file": "sterne-regular.png",
+        "width": 150,
+        "height": 137
+      },
+      {
+        "name": "STERNE Express",
+        "description": "Livraison express aux entreprises et aux particuliers",
+        "file": "sterne-express.png",
+        "width": 150,
+        "height": 137
+      },
+      {
+        "name": "STERNE Time Critical",
+        "description": "Transport urgent à l’international",
+        "file": "sterne-time-critical.png",
+        "width": 150,
+        "height": 137
+      },
+      {
+        "name": "STERNE Care",
+        "description": "Logistique pour les professionnels de santé",
+        "file": "sterne-care.png",
+        "width": 150,
+        "height": 136
+      },
+      {
+        "name": "STERNE City",
+        "description": "Livraison urbaine et du dernier kilomètre",
+        "file": "sterne-city.png",
+        "width": 150,
+        "height": 136
+      },
+      {
+        "name": "NOX",
+        "description": "Livraison express de nuit en Europe",
+        "file": "nox.png",
+        "width": 150,
+        "height": 150
+      }
+    ]
+  },
   "zones": {
     "eyebrow": "Implantation et mobilité",
     "title": "Des secteurs déjà bien pratiqués",
@@ -132,6 +192,7 @@
         "links": [
           {"id": "services", "label": "Services"},
           {"id": "experience", "label": "Expérience"},
+          {"id": "groupe-sterne", "label": "Groupe STERNE"},
           {"id": "zones", "label": "Zones desservies"}
         ]
       },
