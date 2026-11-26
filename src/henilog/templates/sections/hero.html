@@ -1,0 +1,24 @@
+{% set hero = site.hero %}
+<section class="hero" id="accueil" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow">{{ hero.eyebrow }}</span>
+      <h1 id="hero-title">{{ hero.title }} <span>{{ hero.highlight }}</span></h1>
+      <p class="hero-lead">{{ hero.intro }}</p>
+      <div class="hero-actions">
+        <a class="button" href="#contact">{{ hero.primary_action }}</a>
+        <a class="button button-outline" href="#services">{{ hero.secondary_action }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="hero-facts">
+  <ul class="wrap fact-grid">
+    {% for fact in hero.facts %}
+      <li>
+        <strong>{{ fact.title }}</strong>
+        <span>{{ fact.description }}</span>
+      </li>
+    {% endfor %}
+  </ul>
+</div>

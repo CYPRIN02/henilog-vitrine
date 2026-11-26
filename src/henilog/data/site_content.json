@@ -1,0 +1,149 @@
+{
+  "site_name": "HENILOG",
+  "page_title": "HENILOG — Transport routier de proximité",
+  "description": "HENILOG organise et réalise des tournées de livraison à Paris, dans les Yvelines et en Île-de-France.",
+  "draft_notice": "MAQUETTE DE TRAVAIL — contenus et coordonnées à valider par la direction de HENILOG avant publication publique",
+  "navigation": [
+    {"id": "accueil", "label": "Accueil"},
+    {"id": "services", "label": "Services"},
+    {"id": "experience", "label": "Expérience"},
+    {"id": "zones", "label": "Zones desservies"},
+    {"id": "entreprise", "label": "L’entreprise"},
+    {"id": "contact", "label": "Contact"}
+  ],
+  "quote_label": "Demander un devis",
+  "hero": {
+    "eyebrow": "Transport routier de proximité",
+    "title": "Vos tournées,",
+    "highlight": "notre engagement terrain",
+    "intro": "HENILOG organise et réalise des tournées de livraison en Île-de-France. Une équipe de chauffeurs expérimentée sur Paris, les Yvelines et les secteurs environnants.",
+    "primary_action": "Étudier votre besoin",
+    "secondary_action": "Voir nos services",
+    "facts": [
+      {"title": "Depuis 2023", "description": "Une expérience construite sur le terrain"},
+      {"title": "Paris & Île-de-France", "description": "Tournées urbaines et départementales"},
+      {"title": "Chauffeurs opérationnels", "description": "Connaissance des contraintes de livraison"},
+      {"title": "Transport réglementé", "description": "Entreprise inscrite au registre national"}
+    ]
+  },
+  "services": {
+    "eyebrow": "Ce que nous faisons",
+    "title": "Des services simples et concrets",
+    "intro": "HENILOG intervient comme partenaire opérationnel auprès des entreprises qui ont besoin de chauffeurs, de véhicules et d’une organisation fiable pour leurs tournées.",
+    "cards": [
+      {
+        "icon": "🚚",
+        "title": "Tournées de livraison",
+        "description": "Prise en charge de tournées régulières ou ponctuelles avec plusieurs points de livraison.",
+        "points": ["Préparation du départ", "Respect de l’ordre des étapes", "Retour d’information terrain"]
+      },
+      {
+        "icon": "📍",
+        "title": "Livraison de proximité",
+        "description": "Transport de marchandises en véhicules légers sur Paris, les Yvelines et en Île-de-France.",
+        "points": ["Zones urbaines et périurbaines", "Livraison multi-adresses", "Adaptation aux créneaux clients"]
+      },
+      {
+        "icon": "🤝",
+        "title": "Sous-traitance transport",
+        "description": "Capacité opérationnelle pour renforcer les équipes d’un donneur d’ordre.",
+        "points": ["Chauffeurs affectés aux missions", "Continuité des tournées", "Coordination avec l’exploitation"]
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": "Notre savoir-faire",
+    "title": "Une expérience acquise tournée après tournée",
+    "intro": "Depuis sa création, HENILOG développe son activité en sous-traitance auprès de NOVEA. Cette collaboration a permis à l’équipe de consolider une expérience pratique : préparation des départs, parcours multi-clients, adaptation aux imprévus et suivi des livraisons.",
+    "photo": {
+      "file": "camion.jpg",
+      "alt": "Camion de transport sur la route au coucher du soleil",
+      "title": "Une équipe terrain",
+      "description": "au contact quotidien des réalités de la livraison"
+    },
+    "points": [
+      {"title": "Connaissance du terrain", "description": "Circulation, accès, horaires et contraintes des sites."},
+      {"title": "Habitude des tournées longues", "description": "Enchaînement organisé de nombreuses étapes."},
+      {"title": "Souplesse opérationnelle", "description": "Renfort, remplacement et adaptation des équipes."}
+    ],
+    "partner": {
+      "eyebrow": "Partenaire opérationnel",
+      "title": "NOVEA, une expérience structurante",
+      "description": "HENILOG réalise depuis ses débuts des missions de transport en sous-traitance pour NOVEA. Cette expérience constitue une référence de terrain dans la gestion de tournées et la coordination quotidienne avec un donneur d’ordre.",
+      "tags": ["Sous-traitance", "Tournées régulières", "Gestion des chauffeurs", "Suivi opérationnel"]
+    }
+  },
+  "zones": {
+    "eyebrow": "Implantation et mobilité",
+    "title": "Des secteurs déjà bien pratiqués",
+    "intro": "Les équipes interviennent sur plusieurs bassins d’Île-de-France, avec une expérience particulière de Paris et des Yvelines.",
+    "map": {
+      "label": "Île-de-France",
+      "title": "Des tournées adaptées à chaque secteur",
+      "description": "Chaque mission est organisée selon les adresses, créneaux, véhicules et contraintes du donneur d’ordre."
+    },
+    "areas": [
+      {"title": "Paris et petite couronne", "description": "Livraisons urbaines, circulation dense, accès réglementés et contraintes de stationnement."},
+      {"title": "Yvelines — département 78", "description": "Tournées multi-villes et multi-clients, notamment autour de Poissy, Les Mureaux et Mantes-la-Jolie."},
+      {"title": "Île-de-France", "description": "Intervention élargie selon le besoin, la mission et les moyens disponibles."},
+      {"title": "Autres destinations", "description": "Étude au cas par cas pour les missions ponctuelles hors secteurs habituels."}
+    ]
+  },
+  "company": {
+    "eyebrow": "Informations vérifiées",
+    "title": "HENILOG en bref",
+    "intro": "Une entreprise française de transport routier de marchandises, enregistrée et implantée à Saint-Denis.",
+    "facts": [
+      {"label": "Raison sociale", "value": "HENILOG — SAS"},
+      {"label": "SIREN", "value": "980 334 932"},
+      {"label": "Activité", "value": "Fret routier de proximité — 4941B"},
+      {"label": "Siège social", "value": "Saint-Denis — 93210"},
+      {"label": "Création", "value": "16 octobre 2023"},
+      {"label": "Direction", "value": "Henintsoa Rakotonirina"},
+      {"label": "Capital social", "value": "55 000 €"},
+      {"label": "Registre transport", "value": "Inscription nationale active"}
+    ],
+    "sources": "Sources publiques : RNE/INSEE et registre national des entreprises de transport routier de marchandises, actualisés en novembre 2026."
+  },
+  "contact": {
+    "eyebrow": "Parlons transport",
+    "title": "Une tournée à confier ?",
+    "intro": "Présentez vos besoins : zone, fréquence, nombre de points, volume et créneaux. HENILOG pourra étudier l’organisation adaptée.",
+    "details": [
+      {"label": "Siège social", "value": "48 B rue du Bailly, 93210 Saint-Denis"},
+      {"label": "Activité", "value": "Transport routier de marchandises de proximité"},
+      {"label": "Contact direct", "value": "Téléphone et e-mail à confirmer avec HENILOG"}
+    ],
+    "form_label": "Demande de contact",
+    "form_title": "Décrivez votre mission",
+    "placeholders": {
+      "company": "Votre nom",
+      "phone": "Votre numéro",
+      "email": "vous@entreprise.fr",
+      "message": "Départ, destinations, fréquence, nombre de points, type de marchandise…"
+    },
+    "preview_message": "Formulaire de démonstration validé. Votre demande n’a pas été transmise."
+  },
+  "footer": {
+    "description": "Transport routier de marchandises et organisation de tournées en Île-de-France.",
+    "columns": [
+      {
+        "title": "Navigation",
+        "links": [
+          {"id": "services", "label": "Services"},
+          {"id": "experience", "label": "Expérience"},
+          {"id": "zones", "label": "Zones desservies"}
+        ]
+      },
+      {
+        "title": "Entreprise",
+        "links": [
+          {"id": "entreprise", "label": "Informations légales"},
+          {"id": "contact", "label": "Contact"}
+        ]
+      }
+    ],
+    "copyright": "© 2026 HENILOG — Maquette de travail.",
+    "identity": "SIREN 980 334 932 · Saint-Denis"
+  }
+}

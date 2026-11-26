@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ site.description }}">
+  {% if site.draft_notice %}<meta name="robots" content="noindex">{% endif %}
+  <title>{{ site.page_title }}</title>
+  <link rel="stylesheet" href="{{ asset_url('css/site.css') }}">
+  <script src="{{ asset_url('js/site.js') }}" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#accueil">Aller au contenu</a>
+  {% if site.draft_notice %}
+    <div class="work-notice">{{ site.draft_notice }}</div>
+  {% endif %}
+  <header class="site-header">
+    <nav class="wrap navigation" aria-label="Navigation principale">
+      <a class="logo" href="#accueil">
+        <span class="logo-mark" aria-hidden="true"></span>{{ site.site_name }}
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span aria-hidden="true">☰</span><span class="visually-hidden">Menu</span>
+      </button>
+      <div class="nav-links" id="main-nav">
+        {% for link in site.navigation %}
+          <a href="#{{ link.id }}">{{ link.label }}</a>
+        {% endfor %}
+      </div>
+      <a class="button nav-quote" href="#contact">{{ site.quote_label }}</a>
+    </nav>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="logo footer-logo" href="#accueil">{{ site.site_name }}</a>
+          <p>{{ site.footer.description }}</p>
+        </div>
+        {% for column in site.footer.columns %}
+          <nav aria-label="{{ column.title }}">
+            <p class="footer-heading">{{ column.title }}</p>
+            {% for link in column.links %}
+              <a href="#{{ link.id }}">{{ link.label }}</a>
+            {% endfor %}
+          </nav>
+        {% endfor %}
+      </div>
+      <div class="footer-bottom">
+        <span>{{ site.footer.copyright }}</span>
+        <span>{{ site.footer.identity }}</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

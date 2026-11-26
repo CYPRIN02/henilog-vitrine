@@ -1,0 +1,14 @@
+services:
+  web:
+    build: .
+    restart: unless-stopped
+    environment:
+      APP_ENV: production
+      SECRET_KEY: ${SECRET_KEY:?Définissez SECRET_KEY dans .env}
+    ports:
+      - "8000:8000"
+    volumes:
+      - henilog_data:/app/instance
+
+volumes:
+  henilog_data:

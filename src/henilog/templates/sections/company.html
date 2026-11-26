@@ -1,0 +1,12 @@
+{% from "macros.html" import section_heading %}
+<section class="section section-dark" id="entreprise" aria-labelledby="company-title">
+  <div class="wrap">
+    {{ section_heading(site.company, "company-title") }}
+    <dl class="company-grid">
+      {% for fact in site.company.facts %}
+        <div><dt>{{ fact.label }}</dt><dd>{{ fact.value }}</dd></div>
+      {% endfor %}
+    </dl>
+    <p class="company-sources">{{ site.company.sources }}</p>
+  </div>
+</section>

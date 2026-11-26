@@ -1,0 +1,19 @@
+{% from "macros.html" import section_heading %}
+{% set services = site.services %}
+<section class="section section-soft" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    {{ section_heading(services, "services-title") }}
+    <div class="service-grid">
+      {% for card in services.cards %}
+        <article class="service-card">
+          <span class="service-icon" aria-hidden="true">{{ card.icon }}</span>
+          <h3>{{ card.title }}</h3>
+          <p>{{ card.description }}</p>
+          <ul>
+            {% for point in card.points %}<li>{{ point }}</li>{% endfor %}
+          </ul>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

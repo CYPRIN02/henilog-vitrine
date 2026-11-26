@@ -1,0 +1,39 @@
+{% set experience = site.experience %}
+<section class="section" id="experience" aria-labelledby="experience-title">
+  <div class="wrap">
+    <div class="experience-grid">
+      <figure class="experience-photo">
+        <img src="{{ asset_url('images/' ~ experience.photo.file) }}" alt="{{ experience.photo.alt }}" loading="lazy">
+        <figcaption class="photo-note">
+          <strong>{{ experience.photo.title }}</strong>
+          {{ experience.photo.description }}
+        </figcaption>
+      </figure>
+      <div>
+        <span class="eyebrow">{{ experience.eyebrow }}</span>
+        <h2 class="section-title" id="experience-title">{{ experience.title }}</h2>
+        <p class="experience-intro">{{ experience.intro }}</p>
+        <ul class="experience-points">
+          {% for point in experience.points %}
+            <li>
+              <span class="check-icon" aria-hidden="true">✓</span>
+              <div><strong>{{ point.title }}</strong><small>{{ point.description }}</small></div>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+    <article class="partner">
+      <div>
+        <span class="eyebrow">{{ experience.partner.eyebrow }}</span>
+        <h3>{{ experience.partner.title }}</h3>
+      </div>
+      <div>
+        <p>{{ experience.partner.description }}</p>
+        <ul class="partner-tags">
+          {% for tag in experience.partner.tags %}<li>{{ tag }}</li>{% endfor %}
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>

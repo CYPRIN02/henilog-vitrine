@@ -1,0 +1,24 @@
+{% macro section_heading(section, title_id) %}
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">{{ section.eyebrow }}</span>
+      <h2 class="section-title" id="{{ title_id }}">{{ section.title }}</h2>
+    </div>
+    <p>{{ section.intro }}</p>
+  </div>
+{% endmacro %}
+
+{% macro contact_field(field, placeholder="", wide=false, input_type=none, autocomplete=none) %}
+  <div class="field{% if wide %} field-wide{% endif %}">
+    {{ field.label }}{% if field.flags.required %} <span class="field-required" aria-hidden="true">*</span>{% endif %}
+    {% set attrs = {"placeholder": placeholder} if placeholder else {} %}
+    {% if input_type %}{% set _ = attrs.update({"type": input_type, "autocomplete": autocomplete}) %}{% endif %}
+    {% if field.type == "TextAreaField" %}{% set _ = attrs.update({"rows": 6}) %}{% endif %}
+    {% if field.errors %}
+      {{ field(aria_invalid="true", aria_describedby=field.id ~ "-error", **attrs) }}
+      <p class="field-error" id="{{ field.id }}-error">{{ field.errors | join(" ") }}</p>
+    {% else %}
+      {{ field(**attrs) }}
+    {% endif %}
+  </div>
+{% endmacro %}

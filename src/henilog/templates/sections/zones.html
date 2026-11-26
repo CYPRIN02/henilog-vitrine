@@ -1,0 +1,22 @@
+{% from "macros.html" import section_heading %}
+{% set zones = site.zones %}
+<section class="section section-soft" id="zones" aria-labelledby="zones-title">
+  <div class="wrap">
+    {{ section_heading(zones, "zones-title") }}
+    <div class="zone-grid">
+      <div class="zone-map">
+        <span class="tag">{{ zones.map.label }}</span>
+        <h3>{{ zones.map.title }}</h3>
+        <p>{{ zones.map.description }}</p>
+      </div>
+      <div class="zone-list">
+        {% for area in zones.areas %}
+          <article class="zone-card">
+            <h3>{{ area.title }}</h3>
+            <p>{{ area.description }}</p>
+          </article>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
